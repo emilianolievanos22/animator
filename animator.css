@@ -336,9 +336,6 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   letter-spacing: 0.04em;
   text-align: center;
 }
-.keepy-feet.keepy-onbody {
-  transform: translate(-50%, -50%);
-}
 .keepy-juggles,
 .keepy-count {
   margin: 0;
